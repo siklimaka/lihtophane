@@ -1,0 +1,1 @@
+{"name":"lithophane","type":"module","private":true,"scripts":{"test":"node --test test.mjs","start":"python3 -m http.server 3000"}}
